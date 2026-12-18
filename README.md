@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Intelligent Advisor & Smart Forms](https://oracle.com)**  
-
-  Enterprise dynamic interview and smart form platform that adapts questions in real time based on business rules, validates complex eligibility criteria, and populates official documents.
-
-
-
-- **[Jotform](https://jotform.com)**  
-
-  Comprehensive online form builder featuring drag-and-drop widgets, conditional logic, payment processing, PDF form conversion, and automated approval workflows.
-
-
-
-- **[Typeform](https://typeform.com)**  
-
-  Conversational form and survey platform known for its one-question-at-a-time user interface, high completion rates, logic jumps, and interactive lead-capture quizzes.
-
-
-
-- **[Formstack](https://formstack.com)**  
-
-  Workplace productivity and data capture suite combining no-code forms, automated document generation, and electronic signatures with HIPAA and GDPR compliance.
-
-
-
-- **[Google Forms](https://google.com)**  
-
-  Ubiquitous cloud-based form and quiz builder tightly integrated with Google Workspace and Google Sheets for instant response aggregation and real-time charts.
-
-
-
-- **[Tally](https://tally.so)**  
-
-  Modern, doc-style form builder allowing teams to type questions and logic blocks directly like a Notion document with generous free tiers and webhook integrations.
-
-
-
-- **[Paperform](https://paperform.co)**  
-
-  Design-centric digital form and landing-page builder combining rich media, custom calculations, scheduling, and e-commerce checkouts in a single customizable document flow.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  Document automation, proposal, and electronic signature platform enabling teams to capture structured client data, generate contracts, and collect legally binding signatures.
-
-
-
-- **[DocuSign](https://docusign.com)**  
-
-  Industry-standard electronic signature and Intelligent Agreement Management platform offering web forms, guided signing workflows, identity verification, and tamper-evident audit trails.
-
-
-
-- **[Cognito Forms](https://cognitoforms.com)**  
-
-  Powerful online form builder specializing in complex mathematical calculations, repeating sections, multi-page workflows, and role-based data routing.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Forms](https://google.com)** | Ubiquitous cloud-based form and quiz builder tightly integrated with Google Workspace and Google Sheets for instant response aggregation and real-time charts. | **$7/user/mo** (Google Workspace Business Starter, annual) or $8.40/mo flexible | **Free forever** for personal Google accounts (unlimited forms & responses, bound by 15 GB pooled Google Drive storage for file uploads) | **$402.84B** annual revenue (Alphabet) |
+| **[Oracle Intelligent Advisor & Smart Forms](https://oracle.com)** | Enterprise dynamic interview and smart form platform that adapts questions in real time based on business rules, validates complex eligibility criteria, and populates official documents. | **Enterprise / Cloud Suite** (licensed with Oracle Cloud CX/Service; no standalone retail tier) | **Oracle Cloud Free Tier** (initial cloud credits & Always Free services) + free learning/sandbox models | **$67.4B** annual revenue (~$300B–$350B market cap) |
+| **[DocuSign](https://docusign.com)** | Industry-standard electronic signature and Intelligent Agreement Management platform offering web forms, guided signing workflows, identity verification, and tamper-evident audit trails. | **$10–$11/mo** (Personal, annual) or $15/mo monthly (5 envelopes/mo) | **30-day free trial** for sending documents (no permanent free sender tier; signing is always free) | **$3.2B+** annual revenue (~$15B market cap) |
+| **[PandaDoc](https://pandadoc.com)** | Document automation, proposal, and electronic signature platform enabling teams to capture structured client data, generate contracts, and collect legally binding signatures. | **$19/user/mo** (Starter, annual) or $35/user/mo monthly | **Free forever** (5 documents/mo, 2 recipients/document, 5 reusable templates, unlimited seats) | **$100M+** ARR ($1B valuation) |
+| **[Typeform](https://typeform.com)** | Conversational form and survey platform known for its one-question-at-a-time user interface, high completion rates, logic jumps, and interactive lead-capture quizzes. | **$28/mo** (Basic, annual) or $39/mo monthly (100 responses/mo, 1 user) | **Free forever** (unlimited forms, **10 responses/mo** total across all forms) | **$70M+** ARR ($935M valuation) |
+| **[Formstack](https://formstack.com)** | Workplace productivity and data capture suite combining no-code forms, automated document generation, and electronic signatures with HIPAA and GDPR compliance. | **$83/mo** (Forms, annual) or $99/mo monthly (25 forms, 1,000 submissions/form, 1 user) | **14-day free trial** (no credit card required; no permanent free tier) | **$50M+** ARR ($425M growth round) |
+| **[Jotform](https://jotform.com)** | Comprehensive online form builder featuring drag-and-drop widgets, conditional logic, payment processing, PDF form conversion, and automated approval workflows. | **$34/mo** (Bronze, annual) or $39/mo monthly (1 user) | **Free forever** (5 active forms, 100 submissions/mo, 500 total stored submissions, 100 MB storage, 10 payments/mo) | **~$50M–$100M+ est.** revenue (private/bootstrapped) |
+| **[Paperform](https://paperform.co)** | Design-centric digital form and landing-page builder combining rich media, custom calculations, scheduling, and e-commerce checkouts in a single customizable document flow. | **$24/mo** (Essentials, annual) or $29/mo monthly (1,200 submissions/yr) | **Free forever** (30 submissions/mo) + **7-day Pro free trial** (no credit card required) | **~$2M–$22M est.** ARR (private/bootstrapped) |
+| **[Tally](https://tally.so)** | Modern, doc-style form builder allowing teams to type questions and logic blocks directly like a Notion document with generous free tiers and webhook integrations. | **$24/mo** (Pro, annual) or $29/mo monthly | **Free forever** (unlimited forms & responses under fair use; 10 MB max per file upload, Tally branding) | **~$6M–$6.2M** ARR (bootstrapped) |
+| **[Cognito Forms](https://cognitoforms.com)** | Powerful online form builder specializing in complex mathematical calculations, repeating sections, multi-page workflows, and role-based data routing. | **$19/mo** (Pro, annual) or $24/mo monthly (2,000 entries/mo, 2 users) | **Free forever** (100 entries/mo, 100 MB storage, 1 user, 1%–2% payment fee) | **~$5.1M est.** ARR (private) |
 
 
 
