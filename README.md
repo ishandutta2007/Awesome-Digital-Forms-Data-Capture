@@ -55,87 +55,87 @@ The global digital forms, survey software, and e-signature market is estimated a
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform frequently paired with webhook-enabled open-source forms to validate, enrich, and sync captured records across apps.
 
-- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Self-hosted PDF toolkit for flattening, filling, and extracting structured AcroForm data from legacy government and enterprise PDF forms.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms any SQL database into a smart spreadsheet with shareable public data-entry forms, views, and webhook automations.
 
-- **[React Hook Form](https://github.com/react-hook-form/react-hook-form)** [![GitHub stars](https://img.shields.io/github/stars/react-hook-form/react-hook-form?style=social&color=white)](https://github.com/react-hook-form/react-hook-form/stargazers)  
+- **[React Hook Form](https://github.com/react-hook-form/react-hook-form)** [![GitHub_Stars](https://img.shields.io/github/stars/react-hook-form/react-hook-form?style=social&color=white)](https://github.com/react-hook-form/react-hook-form/stargazers)  
   Performant, flexible, and extensible open-source React library for building type-safe forms with minimal re-renders and seamless Zod/Yup schema validation.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source headless data platform featuring a customizable visual data studio and relational form builder over any SQL database.
 
-- **[Formik](https://github.com/jaredpalmer/formik)** [![GitHub stars](https://img.shields.io/github/stars/jaredpalmer/formik?style=social&color=white)](https://github.com/jaredpalmer/formik/stargazers)  
+- **[Formik](https://github.com/jaredpalmer/formik)** [![GitHub_Stars](https://img.shields.io/github/stars/jaredpalmer/formik?style=social&color=white)](https://github.com/jaredpalmer/formik/stargazers)  
   Popular open-source React form state management library handling form values, validation, error messages, and submission lifecycles.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code platform enabling internal teams to build multi-step data capture forms, CRUD workflows, and approval portals backed by PostgreSQL, MySQL, or internal tables.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source no-code automation tool used to route incoming form submissions into CRMs, SQL databases, Slack, and email pipelines.
 
-- **[Docuseal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[Docuseal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Fast, self-hosted open-source document signing and PDF form-filling platform written in Ruby allowing users to complete and sign multi-field documents on any device.
 
-- **[Documenso](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Leading open-source, self-hostable DocuSign alternative for creating signable templates, capturing form fields, and collecting cryptographically verified electronic signatures.
 
-- **[React JSON Schema Form (RJSF)](https://github.com/rjsf-team/react-jsonschema-form)** [![GitHub stars](https://img.shields.io/github/stars/rjsf-team/react-jsonschema-form?style=social&color=white)](https://github.com/rjsf-team/react-jsonschema-form/stargazers)  
+- **[React JSON Schema Form (RJSF)](https://github.com/rjsf-team/react-jsonschema-form)** [![GitHub_Stars](https://img.shields.io/github/stars/rjsf-team/react-jsonschema-form?style=social&color=white)](https://github.com/rjsf-team/react-jsonschema-form/stargazers)  
   Declarative React component library for automatically generating web forms from JSON Schema specifications.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Flagship open-source experience management and form/survey platform offering a sleek no-code builder, conditional logic, link surveys, and targeted in-app micro-surveys.
 
-- **[Formily](https://github.com/alibaba/formily)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/formily?style=social&color=white)](https://github.com/alibaba/formily/stargazers)  
+- **[Formily](https://github.com/alibaba/formily)** [![GitHub_Stars](https://img.shields.io/github/stars/alibaba/formily?style=social&color=white)](https://github.com/alibaba/formily/stargazers)  
   Alibaba's high-performance, schema-driven form solution for React and Vue, designed for complex enterprise data-entry interfaces.
 
-- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
+- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub_Stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
   Open-source conversational form and chatbot builder with a visual drag-and-drop flow editor, conditional branching, and webhook integrations.
 
-- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
+- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub_Stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
   Modern open-source online form builder designed as a self-hosted alternative to Typeform and Google Forms with multi-step layouts, logic jumps, and analytics.
 
-- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
+- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub_Stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
   Feature-rich open-source JavaScript form and survey rendering library supporting React, Angular, Vue, and vanilla JS with complex branching, validation, and JSON schema definitions.
 
-- **[FormKit](https://github.com/formkit/formkit)** [![GitHub stars](https://img.shields.io/github/stars/formkit/formkit?style=social&color=white)](https://github.com/formkit/formkit/stargazers)  
+- **[FormKit](https://github.com/formkit/formkit)** [![GitHub_Stars](https://img.shields.io/github/stars/formkit/formkit?style=social&color=white)](https://github.com/formkit/formkit/stargazers)  
   Modern open-source form-building framework for Vue featuring schema-driven generation, accessible inputs, validation rules, and multi-step wizard components.
 
-- **[OpnForm](https://github.com/JhumanJ/OpnForm)** [![GitHub stars](https://img.shields.io/github/stars/JhumanJ/OpnForm?style=social&color=white)](https://github.com/JhumanJ/OpnForm/stargazers)  
+- **[OpnForm](https://github.com/JhumanJ/OpnForm)** [![GitHub_Stars](https://img.shields.io/github/stars/JhumanJ/OpnForm?style=social&color=white)](https://github.com/JhumanJ/OpnForm/stargazers)  
   Clean, fast, open-source form builder built with Laravel and Vue offering an intuitive Notion/Tally-like creation experience, file uploads, and webhook notifications.
 
-- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   Mature, enterprise-ready open-source online survey and statistical data capture platform supporting 80+ languages, complex branching expressions, and token-based access.
 
-- **[OhMyForm](https://github.com/ohmyform/ohmyform)** [![GitHub stars](https://img.shields.io/github/stars/ohmyform/ohmyform?style=social&color=white)](https://github.com/ohmyform/ohmyform/stargazers)  
+- **[OhMyForm](https://github.com/ohmyform/ohmyform)** [![GitHub_Stars](https://img.shields.io/github/stars/ohmyform/ohmyform?style=social&color=white)](https://github.com/ohmyform/ohmyform/stargazers)  
   Open-source conversational form builder inspired by Typeform, supporting embeddable widgets, custom themes, logic jumps, and CSV/JSON exports.
 
-- **[JSON Forms](https://github.com/eclipsesource/jsonforms)** [![GitHub stars](https://img.shields.io/github/stars/eclipsesource/jsonforms?style=social&color=white)](https://github.com/eclipsesource/jsonforms/stargazers)  
+- **[JSON Forms](https://github.com/eclipsesource/jsonforms)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipsesource/jsonforms?style=social&color=white)](https://github.com/eclipsesource/jsonforms/stargazers)  
   Open-source declarative framework for automatically generating complex, customizable web forms directly from JSON Schema and UI Schema definitions.
 
-- **[Form.io](https://github.com/formio/formio)** [![GitHub stars](https://img.shields.io/github/stars/formio/formio?style=social&color=white)](https://github.com/formio/formio/stargazers)  
+- **[Form.io](https://github.com/formio/formio)** [![GitHub_Stars](https://img.shields.io/github/stars/formio/formio?style=social&color=white)](https://github.com/formio/formio/stargazers)  
   Combined open-source form and data management platform for developers that renders dynamic drag-and-drop JSON forms while automatically generating REST APIs for captured data.
 
-- **[Uniforms](https://github.com/vazco/uniforms)** [![GitHub stars](https://img.shields.io/github/stars/vazco/uniforms?style=social&color=white)](https://github.com/vazco/uniforms/stargazers)  
+- **[Uniforms](https://github.com/vazco/uniforms)** [![GitHub_Stars](https://img.shields.io/github/stars/vazco/uniforms?style=social&color=white)](https://github.com/vazco/uniforms/stargazers)  
   Set of React libraries for building schema-driven forms automatically from JSON Schema, GraphQL, or Zod schemas.
 
-- **[Orbeon Forms CE (XForms)](https://github.com/orbeon/orbeon-forms)** [![GitHub stars](https://img.shields.io/github/stars/orbeon/orbeon-forms?style=social&color=white)](https://github.com/orbeon/orbeon-forms/stargazers)  
+- **[Orbeon Forms CE (XForms)](https://github.com/orbeon/orbeon-forms)** [![GitHub_Stars](https://img.shields.io/github/stars/orbeon/orbeon-forms?style=social&color=white)](https://github.com/orbeon/orbeon-forms/stargazers)  
   Enterprise-grade open-source smart forms solution built on the W3C XForms standard for building complex, multi-page government and financial forms with PDF output.
 
-- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
+- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
   Privacy-first open-source survey and form app integrated into Nextcloud, providing a sovereign self-hosted alternative to Google Forms with spreadsheet export.
 
-- **[ODK Central (Open Data Kit)](https://github.com/getodk/central)** [![GitHub stars](https://img.shields.io/github/stars/getodk/central?style=social&color=white)](https://github.com/getodk/central/stargazers)  
+- **[ODK Central (Open Data Kit)](https://github.com/getodk/central)** [![GitHub_Stars](https://img.shields.io/github/stars/getodk/central?style=social&color=white)](https://github.com/getodk/central/stargazers)  
   Industry-standard open-source mobile data collection platform trusted globally for offline field surveys, GPS/geoshape capture, barcode scanning, and XLSForm logic.
 
-- **[KoboToolbox](https://github.com/kobotoolbox/kpi)** [![GitHub stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
+- **[KoboToolbox](https://github.com/kobotoolbox/kpi)** [![GitHub_Stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
   Comprehensive open-source suite of tools for field data collection in humanitarian crises, global development, and research—supporting offline mobile and web forms.
 
 **Frameworks for building custom systems**: Combine **Formbricks** or **OpnForm** (modern conversational and web form builders), **ODK Central** (offline-first mobile field data collection), **Documenso** or **Docuseal** (PDF form filling and electronic signatures), **NocoDB** (structured relational storage for submissions), and **n8n** (automated validation and downstream CRM/database routing) for a complete, 100% open-source Digital Forms & Data Capture platform.
